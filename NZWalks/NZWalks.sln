@@ -5,6 +5,8 @@ VisualStudioVersion = 17.7.34202.233
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NZWalks.API", "NZWalks.API\NZWalks.API.csproj", "{D3D9CDC5-7947-4A8A-85C6-ED6EBE0C87C2}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NZWalks.Tests", "NZWalks.Tests\NZWalks.Tests.csproj", "{3D499C5E-6E6A-4D6A-B342-728CA9EC63E5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{D3D9CDC5-7947-4A8A-85C6-ED6EBE0C87C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D3D9CDC5-7947-4A8A-85C6-ED6EBE0C87C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D3D9CDC5-7947-4A8A-85C6-ED6EBE0C87C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D499C5E-6E6A-4D6A-B342-728CA9EC63E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D499C5E-6E6A-4D6A-B342-728CA9EC63E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D499C5E-6E6A-4D6A-B342-728CA9EC63E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D499C5E-6E6A-4D6A-B342-728CA9EC63E5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -399,3 +399,7 @@ FodyWeavers.xsd
 
 # Others
 .vscode/
+
+# SQLite local
+*.db
+*.db-*
